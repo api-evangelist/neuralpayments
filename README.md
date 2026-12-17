@@ -1,4 +1,4 @@
-# Neuralpayments
+# Neural Payments
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,62 +64,107 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Neuralpayments is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
+Neural Payments provides a future‑proof payments platform for banks and credit unions, offering ACH, RTP, FedNow, debit‑card networks and digital wallets. The service enables instant disbursements, P2P transfers, fraud‑rules engine, account funding via debit cards, and a unified Payments Hub that integrates multiple rails. It targets financial institutions seeking scalable, compliant, and secure payment solutions with real‑time processing and extensive integration options.
 
-**Areas:** Company
+**Areas:** Payments · Banking · FinTech · ACH · RTP
 
-## Neuralpayments on APIs.io
+## Neural Payments on APIs.io
 
-Everything profiled for Neuralpayments is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/neuralpayments/](https://apis.io/providers/neuralpayments/)** — or go straight to one of the APIs or properties below.
+Everything profiled for Neural Payments is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/neuralpayments/](https://apis.io/providers/neuralpayments/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (9)
 
-- [Neural Payments API](https://apis.io/apis/neuralpayments/neural-payments-api/) — Payments engine API offering integration with ACH, RTP, FedNow, debit card networks and digital wallets for banks and credit unions.
+- [Neural Payments Account API](https://apis.io/apis/neuralpayments/neuralpayments-account-api/) — Resources specific to a Mobile Banking User's bank accounts
+- [Neural Payments Card API](https://apis.io/apis/neuralpayments/neuralpayments-card-api/) — Resources specific to a Mobile Banking User's bank cards
+- [Neural Payments Fi UI Customization API](https://apis.io/apis/neuralpayments/neuralpayments-fiuicustomization-api/) — UI customization and P2P configuration specific to a Financial Institution
+- [Neural Payments Identifier API](https://apis.io/apis/neuralpayments/neuralpayments-identifier-api/) — Phone numbers and emails associated with the Mobile Banking User
+- [Neural Payments Notification API](https://apis.io/apis/neuralpayments/neuralpayments-notification-api/) — Resources specific to a Mobile Banking User's notifications
+- [Neural Payments Request for Pay API](https://apis.io/apis/neuralpayments/neuralpayments-request-for-pay-api/) — **BETA.** Lets a Mobile Banking User ask someone else to pay them. These endpoints are in beta and may change without notice.
+- [Neural Payments Scheduler API](https://apis.io/apis/neuralpayments/neuralpayments-scheduler-api/) — Resources specific to scheduled and recurring transfers
+- [Neural Payments Session API](https://apis.io/apis/neuralpayments/neuralpayments-session-api/) — Resources specific to initiating and destroying sessions
+- [Neural Payments Transfer API](https://apis.io/apis/neuralpayments/neuralpayments-transfer-api/) — Resources specific to a Mobile Banking User's transfers
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Neural Payments Agentic Access](https://apis.io/agentic-access/neuralpayments/neuralpayments-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [ApiExistingOutgoingTransfer](https://apis.io/schemas/neuralpayments/neuralpayments-api-existing-outgoing-transfer/)
+- [CreateSchedule](https://apis.io/schemas/neuralpayments/neuralpayments-create-schedule/)
+- [CreateTransferRequestBody](https://apis.io/schemas/neuralpayments/neuralpayments-create-transfer-request-body/)
+- [ExistingBranding](https://apis.io/schemas/neuralpayments/neuralpayments-existing-branding/)
+- [ExistingCustomization](https://apis.io/schemas/neuralpayments/neuralpayments-existing-customization/)
+- [Schedule](https://apis.io/schemas/neuralpayments/neuralpayments-schedule/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Neuralpayments Context](https://apis.io/jsonld/neuralpayments/neuralpayments-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Neural Payments API Rules](https://apis.io/rules/neuralpayments/neuralpayments-rules/)
+
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Neuralpayments Domain Security](https://apis.io/security/neuralpayments/neuralpayments-domain-security/)
+- [Neural Payments Authentication](https://apis.io/security/neuralpayments/neuralpayments-authentication/)
+- [Neural Payments Domain Security](https://apis.io/security/neuralpayments/neuralpayments-domain-security/)
+- [Neural Payments Trust Center](https://apis.io/security/neuralpayments/neuralpayments-trust-center/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://equityzen.com/company/neuralpayments)
+- [Website](https://www.neuralpayments.com)
+- [Documentation](https://apidocs.neuralpayments.com)
+- [API reference](https://apidocs.neuralpayments.com)
+- [Changelog](https://neuralpayments.com:443/whats-new)
+- [Blog](https://neuralpayments.com:443/blog)
+- [Compliance](https://trust.neuralpayments.com/)
+- [Privacy policy](https://neuralpayments.com:443/privacy-policy)
 
 ## API Evangelist rating
 
-**Kin Score 1.3** — minimal · rubric 0.30.0 · scored 2026-12-16
+**Kin Score 48.7** — developing · rubric 0.30.0 · scored 2026-12-17
 
 | Facet | Score |
 |---|---|
-| Discoverability | 35.7 |
-| Contract quality | 0.0 |
-| Contract governance | 0.0 |
-| Operational transparency | 0.0 |
-| Developer ergonomics | 0.0 |
-| Access clarity | 0.0 |
+| Discoverability | 75.0 |
+| Contract quality | 67.6 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 46.9 |
+| Access clarity | 21.3 |
 
-**Agent readiness 3.0** — human-only
+**Agent readiness 31.2** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
-| Spec Presence | — |
-| Agentic Access | — |
+| Spec Presence | yes |
+| Agentic Access | unknown |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
-| Auth Clarity | — |
+| Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
-| Agent Skills | — |
+| Agent Skills | unknown |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
@@ -128,15 +173,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
-| Pagination Ratio | na |
-| Operation Distinctiveness | na |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 15.7** — Banking & Open Finance
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/neuralpayments/](https://apis.io/providers/neuralpayments/).
 
@@ -144,7 +189,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Neuralpayments: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Neural Payments: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
